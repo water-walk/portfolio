@@ -469,7 +469,7 @@ ul#menu li a {
 <dd style="margin: 0;">Python、Processing（Java）、Arduino（C/C++）、p5.js（JavaScript）、Google Apps Script、Google Colab</dd>
 
 <dt style="font-weight: bold; color: #111; white-space: nowrap; margin: 0;">使用ツール</dt>
-<dd style="margin: 0;">Autodesk Inventor、AutoCAD、Tinkercad、Figma</dd>
+<dd style="margin: 0;">Autodesk Inventor、AutoCAD、Tinkercad</dd>
 
 <dt style="font-weight: bold; color: #111; white-space: nowrap; margin: 0;">趣味</dt>
 <dd style="margin: 0;">カメラ、馬、観劇</dd>
