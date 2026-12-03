@@ -188,7 +188,7 @@ hidemeta: true
 <div class='work-thumb-item' onclick='switchWorkImg(this, "/portfolio/work05_2.jpg")'>
 <img src='/portfolio/work05_2.jpg' alt='サムネイル2'>
 </div>
-<div class='work-thumb-item' onclick='switchWorkImg(this, "/portfolio/work05_3jpg")'>
+<div class='work-thumb-item' onclick='switchWorkImg(this, "/portfolio/work05_3.jpg")'>
 <img src='/portfolio/work05_3.jpg' alt='サムネイル3'>
 </div>
 
