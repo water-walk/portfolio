@@ -186,10 +186,10 @@ hidemeta: true
 <img src='/portfolio/work05.jpg' alt='サムネイル1'>
 </div>
 <div class='work-thumb-item' onclick='switchWorkImg(this, "/portfolio/work05_2.jpg")'>
-<img src='/portfolio/work05_02.jpg' alt='サムネイル2'>
+<img src='/portfolio/work05_2.jpg' alt='サムネイル2'>
 </div>
 <div class='work-thumb-item' onclick='switchWorkImg(this, "/portfolio/work05_3jpg")'>
-<img src='/portfolio/work05_02.jpg' alt='サムネイル3'>
+<img src='/portfolio/work05_3.jpg' alt='サムネイル3'>
 </div>
 
 </div>
