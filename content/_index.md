@@ -508,7 +508,7 @@ NICOGRAPH International 2026, poster
 <dd style="margin: 0; width: 100%;">
 蓮田瑞歩，尼岡利崇<br>
 ろばっとぱぼっく：異種群ロボットへの自発的な介入を促すインタラクションの提案<br>
-芸術科学会 NICOGRAPH2026, ポスター発表予定
+芸術科学会 NICOGRAPH2026, ポスター発表
 </dd>
 
 </dl>

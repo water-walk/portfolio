@@ -204,7 +204,7 @@ hidemeta: true
 <div class='work-info-label'>CONFERENCE PRESENTATION</div>
 <div class='work-info-text'>
 <a href='https://www.art-science.org/nicograph/nicoint2026/' target='_blank' rel='noopener noreferrer' class='conference-link'>NICOGRAPH 2026</a>
-<div class='conference-description'>ポスター発表予定</div>
+<div class='conference-description'>ポスター発表</div>
 </div>
 </div>
 
